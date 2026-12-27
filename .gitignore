@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Generated media and intermediate files
+**/work/
+**/output.mp4
+**/cover.jpg
+**/copy.md
+**/subs.ass
+**/build_report.json
+**/check/
+/episodes/
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*.json
+cookies*.txt
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
