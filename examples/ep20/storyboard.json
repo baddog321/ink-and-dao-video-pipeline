@@ -1,0 +1,189 @@
+{
+  "episode": "ep20",
+  "topic_id": "daxue-jing-an-lv-de",
+  "series": "每日国学",
+  "title_lines": [
+    "心乱的时候读《大学》",
+    "静而后能安，安而后能虑"
+  ],
+  "source": "《礼记·大学》",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "-8%",
+  "pitch": "-2Hz",
+  "bgm_gain_db": -15,
+  "gap_line": 0.35,
+  "gap_scene": 0.55,
+  "tail_silence": 1.5,
+  "scenes": [
+    {
+      "image": "assets/s1.jpg",
+      "motion": "zoom_in",
+      "section": "开场",
+      "lines": [
+        {
+          "text": "心一乱，为什么越急着想办法，反而越容易做错决定？"
+        },
+        {
+          "text": "两千多年前，《大学》早就把破局的顺序说透了。"
+        }
+      ]
+    },
+    {
+      "image": "assets/s2.jpg",
+      "motion": "pan_right",
+      "section": "原文",
+      "lines": [
+        {
+          "text": "《礼记·大学》说：",
+          "caption": "《礼记·大学》"
+        },
+        {
+          "text": "知止而后有定，定而后能静，",
+          "style": "Quote"
+        },
+        {
+          "text": "静而后能安，安而后能虑，虑而后能得。",
+          "style": "Quote"
+        }
+      ]
+    },
+    {
+      "image": "assets/s3.jpg",
+      "motion": "pan_up",
+      "section": "解读",
+      "lines": [
+        {
+          "text": "古人把稳住心神拆成了五步，第一步叫“知止”——"
+        },
+        {
+          "text": "先看清自己真正想要什么、边界在哪里，不再什么都想抓。"
+        },
+        {
+          "text": "方向定下来，心里的浮躁自然就静了。"
+        }
+      ]
+    },
+    {
+      "image": "assets/s4.jpg",
+      "motion": "pan_down",
+      "section": "解读",
+      "lines": [
+        {
+          "text": "心一静，整个人才能真正安稳下来，不再被焦虑牵着鼻子走。"
+        },
+        {
+          "text": "唯有在安稳的状态里，思考才会清晰透彻，这就是“安而后能虑”。"
+        },
+        {
+          "text": "想清了再出手，事情往往水到渠成，也就自然“有所得”。"
+        }
+      ]
+    },
+    {
+      "image": "assets/s5.jpg",
+      "motion": "zoom_out",
+      "section": "结尾",
+      "lines": [
+        {
+          "text": "静而后能安，安而后能虑。",
+          "style": "Quote"
+        },
+        {
+          "text": "你心乱的时候，通常会用什么方法让自己静下来？评论区聊聊。"
+        },
+        {
+          "text": "关注我，每天读懂一句古人智慧。"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "image": "assets/s1.jpg",
+    "kicker": "《礼记·大学》",
+    "title_lines": [
+      "心乱的时候读《大学》",
+      "五步稳住心神不再内耗"
+    ],
+    "subtitle": "静而后能安 · 安而后能虑"
+  },
+  "copy": {
+    "topic_cn": "静而后能安",
+    "douyin": {
+      "title": "心乱的时候，为什么越急越容易做错决定？",
+      "body": "《礼记·大学》：知止而后有定，定而后能静，静而后能安，安而后能虑，虑而后能得。\n越是焦虑内耗的时候，越别急着硬撑着找答案。古人给了最清醒的五步：先“知止”，明确目标和边界；方向定了，心才能静；心静了，人才安稳；唯有安稳下来，思考才清晰透彻，事情也才水到渠成。\n你心乱的时候，一般用什么方法让自己静下来？评论区聊聊👇\n传统文化",
+      "tags": [
+        "#国学",
+        "#大学",
+        "#静而后能安",
+        "#修心",
+        "#反内耗"
+      ]
+    },
+    "shipinhao": {
+      "title": "心乱的时候读《大学》：静而后能安，安而后能虑",
+      "body": "“知止而后有定，定而后能静，静而后能安，安而后能虑，虑而后能得。”\n人之所以心乱，往往不是事情太难，而是什么都想要、又急着要结果。\n先停一停，看清自己的方向和边界；心定下来、静下来，安稳之后再去思虑，很多难题反而迎刃而解。\n转发给最近有些焦虑的朋友，愿我们都能守住内心的一方静水。",
+      "tags": [
+        "#国学",
+        "#礼记大学",
+        "#静而后能安",
+        "#修身养性",
+        "#每日国学"
+      ],
+      "short_title": "心乱的时候读大学"
+    },
+    "bilibili": {
+      "title": "【每日国学】心乱焦虑时怎么办？《礼记·大学》“知止而后有定，静而后能安”原文+白话解读",
+      "body": "原文（《礼记·大学》）：\n知止而后有定，定而后能静，静而后能安，安而后能虑，虑而后能得。\n\n白话：知道自己应当达到的境界（目标与边界），志向才会坚定；志向坚定，心境才能平静；心境平静，处世才能安稳；处世安稳，才能思虑周详；思虑周详，最终才能有所收获。\n\n面对内耗和迷茫，强行逼自己做决定往往适得其反。按《大学》的顺序先“知止”再“定、静、安、虑”，稳住节奏，才能真正破局。评论区分享你的静心小方法！",
+      "tags": [
+        "国学",
+        "大学",
+        "静而后能安",
+        "修心",
+        "传统文化",
+        "个人成长"
+      ]
+    },
+    "xiaohongshu": {
+      "title": "心乱内耗时，读懂《大学》",
+      "body": "是不是每次一焦虑，就越想快点解决问题，结果越急越乱？\n\n《礼记·大学》里有一句特别治内耗的话：\n「知止而后有定，定而后能静，静而后能安，安而后能虑，虑而后能得。」\n\n🌿 知止 → 定：先想清真正要什么，不再什么都想抓\n🪷 定 → 静：方向明确了，心里的浮躁自然沉淀下来\n🍵 静 → 安 → 虑：心安稳了，思考才通透，不会在情绪里做决定\n✨ 虑 → 得：想清再出手，结果反而水到渠成\n\n心乱的时候，先别急着找答案，先让自己静下来🌙\n你平时怎么帮自己快速静心？评论区交流一下👇",
+      "tags": [
+        "#国学",
+        "#大学",
+        "#静而后能安",
+        "#反内耗",
+        "#修心",
+        "#自我成长",
+        "#读书笔记",
+        "#传统文化"
+      ]
+    },
+    "youtube_tiktok": {
+      "title_cn": "心乱的时候读《大学》：知止而后有定，静而后能安，安而后能虑",
+      "title_en": "Ancient Chinese Wisdom for an Anxious Mind: Stillness Before Clarity (《大学》)",
+      "body_cn": "《礼记·大学》：知止而后有定，定而后能静，静而后能安，安而后能虑，虑而后能得。心乱时别急着做决定，先知止、定心、安静，心安之后思虑自然清晰。",
+      "body_en": "From the Great Learning (《礼记·大学》): \"Know where to abide, and you gain steadiness; from steadiness comes stillness; from stillness comes peace; from peace comes clear deliberation; from clear deliberation comes attainment.\" When your mind feels overwhelmed, don't force an answer—first find your stillness, and clarity will follow.",
+      "tags": [
+        "#国学",
+        "#大学",
+        "#静而后能安",
+        "#Shorts",
+        "#ChinesePhilosophy",
+        "#ChineseWisdom",
+        "#Mindfulness",
+        "#InnerPeace"
+      ]
+    },
+    "kuaishou": {
+      "title": "静而后能安：读《大学》稳住心神",
+      "body": "知止而后有定，定而后能静，静而后能安，安而后能虑，虑而后能得。先停下来，再做决定。",
+      "tags": [
+        "#国学",
+        "#大学",
+        "#静而后能安",
+        "#传统文化"
+      ]
+    }
+  },
+  "language": "zh",
+  "bgm": "guqin_pingsha_luoyan.ogg"
+}
