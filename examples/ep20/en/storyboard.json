@@ -1,0 +1,130 @@
+{
+  "episode": "ep20-en",
+  "topic_id": "daxue-jing-an-lv-de",
+  "language": "en",
+  "channel": "Ink & Dao",
+  "series": "Daily Chinese Wisdom",
+  "title_lines": [
+    "The Great Learning:",
+    "\"Stillness",
+    "Before Clarity\""
+  ],
+  "source": "The Great Learning · Liji",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "bgm": "guqin_pingsha_luoyan.ogg",
+  "bgm_gain_db": -15,
+  "gap_line": 0.4,
+  "gap_scene": 0.7,
+  "tail_silence": 1,
+  "cover": {
+    "image": "../assets/s1.jpg",
+    "kicker": "The Great Learning · Liji",
+    "title_lines": [
+      "Stillness",
+      "Before Clarity"
+    ],
+    "subtitle": "静而后能安，安而后能虑",
+    "seal": "国学"
+  },
+  "scenes": [
+    {
+      "image": "../assets/s1.jpg",
+      "motion": "zoom_in",
+      "lines": [
+        {
+          "text": "When your mind is racing, why does rushing for an answer only make things worse?"
+        },
+        {
+          "text": "The Great Learning laid out the order more than two thousand years ago."
+        }
+      ]
+    },
+    {
+      "image": "../assets/s2.jpg",
+      "motion": "pan_right",
+      "lines": [
+        {
+          "text": "In The Great Learning, it says:"
+        },
+        {
+          "text": "Know where to abide, and steadiness follows.",
+          "style": "Quote",
+          "zh": "知止而后有定"
+        },
+        {
+          "text": "From steadiness comes stillness; from stillness comes peace.",
+          "style": "Quote",
+          "zh": "定而后能静，静而后能安"
+        },
+        {
+          "text": "From peace comes clear thought; from clear thought comes attainment.",
+          "style": "Quote",
+          "zh": "安而后能虑，虑而后能得"
+        }
+      ]
+    },
+    {
+      "image": "../assets/s3.jpg",
+      "motion": "pan_up",
+      "lines": [
+        {
+          "text": "It begins with knowing where to stop."
+        },
+        {
+          "text": "See what you truly want, and where your limits are, instead of grasping at everything."
+        },
+        {
+          "text": "Once that direction is settled, the restlessness starts to quiet."
+        }
+      ]
+    },
+    {
+      "image": "../assets/s4.jpg",
+      "motion": "pan_down",
+      "lines": [
+        {
+          "text": "When the mind is still, you can finally settle."
+        },
+        {
+          "text": "And only then does thinking become clear."
+        },
+        {
+          "text": "Think it through before you act, and the result often comes on its own."
+        }
+      ]
+    },
+    {
+      "image": "../assets/s5.jpg",
+      "motion": "zoom_out",
+      "lines": [
+        {
+          "text": "Stillness first, then peace. Peace first, then clear thought.",
+          "style": "Quote",
+          "zh": "静而后能安，安而后能虑"
+        },
+        {
+          "text": "When your mind is unsettled, what helps you grow still? Tell us below."
+        },
+        {
+          "text": "Follow for one line of ancient Chinese wisdom a day."
+        }
+      ]
+    }
+  ],
+  "copy": {
+    "youtube": {
+      "title": "The Great Learning: \"Stillness Before Clarity\" | Ancient Wisdom for an Anxious Mind",
+      "body": "When your mind is racing, why does rushing for an answer only make things worse? The Great Learning laid out the order more than two thousand years ago.\n\nFrom The Great Learning (《礼记·大学》):\n知止而后有定，定而后能静，静而后能安，安而后能虑，虑而后能得。\n\"Know where to abide, and steadiness follows; from steadiness comes stillness; from stillness comes peace; from peace comes clear thought; from clear thought comes attainment.\"\n\nIt begins with knowing where to stop: see what you truly want, and where your limits are, instead of grasping at everything. Once that direction is settled, the restlessness starts to quiet. When the mind is still, you can finally settle, and only then does thinking become clear. Think it through before you act, and the result often comes on its own.\n\nStillness first, then peace. Peace first, then clear thought.\n\nWhen your mind is unsettled, what helps you grow still? Tell us in the comments.\n\nBackground music: guqin《平沙落雁》(Pingsha Luoyan, \"Wild Geese Descending on the Sandbank\"), performed by Charlie Huang, source: Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pingsha_Luoyan.ogg), license: CC BY 2.5 (https://creativecommons.org/licenses/by/2.5)",
+      "tags": [
+        "#TheGreatLearning",
+        "#ChinesePhilosophy",
+        "#EasternWisdom",
+        "#InkAndDao",
+        "#Stillness",
+        "#Shorts"
+      ]
+    }
+  }
+}
